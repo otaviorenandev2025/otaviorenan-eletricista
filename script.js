@@ -11,7 +11,7 @@ grid.innerHTML=servicos.map(s=>`<article><div style="font-size:28px">⚡</div><h
 function selecionarServico(nome){document.getElementById('fServico').value=nome;document.getElementById('orcamento').scrollIntoView({behavior:'smooth'});atualizarEstimativa();}
 function calc(base,qtd,urg){let mult=urg==='Emergência'?1.6:urg==='Urgente'?1.3:1;let min=Math.round(base*mult*Math.max(1,qtd/5));let max=Math.round(min*1.8);return `R$ ${min} — R$ ${max}`;}
 function atualizarEstimativa(){
- const mapa={instalacao:180,manutencao:120,reforma:350,quadro:280,cabeamento:150,padrao:400};
+ const mapa={instalacao:700,manutencao:300,reforma:680,quadro:350,cabeamento:300,padrao:1.200,iluminacao:100,outro:200};
  const s=document.getElementById('quickServico').value, q=parseInt(document.getElementById('quickQtd').value||5), u=document.getElementById('quickUrgencia').value;
  const urg=u==='emergencia'?'Emergência':u==='urgente'?'Urgente':'Normal';
  document.getElementById('quickEstimate').textContent='Estimativa: '+calc(mapa[s]||200,q,urg);
