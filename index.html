@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Otávio Renan | Eletricista Predial Profissional</title>
+<meta name="description" content="Otávio Renan - Eletricista Predial Profissional. Instalações, manutenção, reformas, quadros de distribuição, cabeamento e padrão de entrada.">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in"><span class="logo-mini">⚡ OTÁVIO RENAN</span><nav><a href="#servicos">Serviços</a><a href="#orcamento">Orçamento</a><a href="#depoimentos">Depoimentos</a><a href="#faq">Dúvidas</a></nav><a class="btn-whats-small" href="https://wa.me/5535997073648?text=Olá%20Otávio!%20Quero%20um%20orçamento." target="_blank" rel="noopener">WhatsApp</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<div class="badge">✓ SERVIÇO COM GARANTIA • NR-10 • SEGURANÇA</div>
+<h1>OTÁVIO RENAN</h1>
+<h2>ELETRICISTA PREDIAL PROFISSIONAL</h2>
+<p class="hero-sub">Instalações elétricas, manutenção, reformas e quadros de distribuição com segurança, organização e garantia. Atendimento predial, comercial e residencial.</p>
+<div class="hero-btns"><a class="btn-gold" href="#orcamento">⚡ Pedir Orçamento Grátis</a><a class="btn-outline" href="https://wa.me/5535997073648" target="_blank" rel="noopener">💬 (53) 99707-3648</a></div>
+<div class="hero-stats"><div><strong>100%</strong><span>Compromisso com segurança</span></div><div><strong>NR-10</strong><span>Normas e procedimentos</span></div><div><strong>3 tipos</strong><span>Predial • Comercial • Residencial</span></div></div>
+</div>
+<div class="hero-card">
+<h3>Orçamento rápido</h3><p>Responda em 1 minuto e receba a estimativa.</p>
+<label>Tipo de serviço<select id="quickServico"><option value="instalacao">Instalação elétrica</option><option value="manutencao">Manutenção</option><option value="reforma">Reforma elétrica</option><option value="quadro">Quadro de distribuição</option><option value="cabeamento">Cabeamento</option><option value="padrao">Padrão de entrada</option></select></label>
+<label>Quantidade / pontos<input id="quickQtd" type="number" min="1" value="5"></label>
+<label>Urgência<select id="quickUrgencia"><option value="normal">Normal</option><option value="urgente">Urgente (+30%)</option><option value="emergencia">Emergência (+60%)</option></select></label>
+<div class="estimate" id="quickEstimate">Estimativa: R$ 250 — R$ 450</div>
+<p class="small">Estimativa inicial. Valor final após visita / análise.</p>
+<a class="btn-gold full" href="#orcamento">Continuar orçamento completo ↓</a>
+</div></div></section>
+
+<section id="servicos" class="section"><div class="wrap"><span class="eyebrow">O QUE EU FAÇO</span><h2>Serviços elétricos completos</h2><p class="lead">Do ponto de tomada ao quadro geral do prédio. Clique em orçar para já deixar o serviço selecionado no formulário.</p>
+<div class="grid" id="servicosGrid"></div></div></section>
+
+<section class="why"><div class="wrap"><span class="eyebrow">POR QUE CONTRATAR</span><h2>Segurança não se improvisa</h2><div class="why-grid">
+<div>🛡️<h3>Garantia de serviço</h3><p>Serviço revisado e testado antes da entrega.</p></div>
+<div>📋<h3>Normas NR-10</h3><p>Procedimentos seguros e materiais adequados.</p></div>
+<div>⚡<h3>Atendimento rápido</h3><p>Prioridade para urgências e emergências.</p></div>
+<div>💰<h3>Orçamento sem compromisso</h3><p>Você sabe o valor antes de aprovar.</p></div>
+<div>🧹<h3>Obra limpa e organizada</h3><p>Cuidado com o seu imóvel do início ao fim.</p></div>
+<div>🔍<h3>Diagnóstico honesto</h3><p>Só trocamos o que realmente precisa.</p></div></div></div></section>
+
+<section class="steps"><div class="wrap"><h2>Como funciona</h2><div class="steps-grid"><div><span>1</span><h3>Você pede orçamento</h3><p>Preencha o formulário ou chame no WhatsApp.</p></div><div><span>2</span><h3>Visita / análise</h3><p>Avaliação do local e do que precisa ser feito.</p></div><div><span>3</span><h3>Proposta fechada</h3><p>Valor, prazo e materiais definidos antes.</p></div><div><span>4</span><h3>Execução com garantia</h3><p>Serviço executado, testado e entregue.</p></div></div></div></section>
+
+<section id="orcamento" class="section orcamento"><div class="wrap"><span class="eyebrow">ORÇAMENTO</span><h2>Peça seu orçamento em 1 minuto</h2><p class="lead">Preencha abaixo. No final você pode enviar tudo pronto pelo WhatsApp.</p>
+<div class="orc-grid"><form id="formOrcamento" class="form">
+<label>Seu nome *<input required id="fNome" placeholder="Ex: João Silva"></label>
+<label>Seu WhatsApp *<input required id="fWhats" placeholder="(53) 99999-9999"></label>
+<div class="two"><label>Tipo de imóvel<select id="fImovel"><option>Predial</option><option>Comercial</option><option>Residencial</option></select></label>
+<label>Urgência<select id="fUrgencia"><option>Normal</option><option>Urgente</option><option>Emergência</option></select></label></div>
+<label>Tipo de serviço<select id="fServico"><option>Instalação elétrica</option><option>Manutenção</option><option>Reforma elétrica</option><option>Quadro de distribuição</option><option>Cabeamento</option><option>Padrão de entrada</option><option>Iluminação / Tomadas</option><option>Outro</option></select></label>
+<label>Quantidade aproximada (pontos / itens)<input id="fQtd" type="number" min="1" value="5"></label>
+<label>Descreva o que precisa *<textarea required id="fDesc" rows="4" placeholder="Ex: Trocar quadro, 3 tomadas novas na sala e revisar disjuntor que está desarmando..."></textarea></label>
+<label>Preferência de contato<select id="fContato"><option>WhatsApp</option><option>Ligação</option></select></label>
+<div class="estimate-box"><strong>Estimativa inicial:</strong><span id="estimateFull">R$ 250 — R$ 450</span><small>Faixa automática conforme serviço, quantidade e urgência. Valor final após visita.</small></div>
+<button class="btn-gold full" type="submit">Gerar resumo do orçamento</button>
+</form>
+<div><div class="summary" id="summaryBox"><h3>Resumo do seu orçamento</h3><p class="muted">Preencha o formulário para ver o resumo aqui.</p></div>
+<a id="btnSendWhats" class="btn-whats full" href="https://wa.me/5535997073648" target="_blank" rel="noopener">💬 Enviar pelo WhatsApp</a>
+<button id="btnCopy" class="btn-outline full">📋 Copiar resumo</button>
+<div class="contact-card"><h3>Prefere falar direto?</h3><p><strong>WhatsApp:</strong> (53) 99707-3648</p><p>Atendimento Predial, Comercial e Residencial</p><p>Serviço com Garantia • Normas e Segurança (NR-10)</p><a class="btn-gold" href="https://wa.me/5535997073648" target="_blank" rel="noopener">Chamar agora</a></div></div></div></div></section>
+
+<section id="depoimentos" class="section"><div class="wrap"><h2>O que dizem os clientes</h2><div class="test-grid">
+<div><div class="stars">★★★★★</div><p>“Organizou todo o quadro do prédio, explicou tudo e deixou tudo identificado. Serviço impecável.”</p><strong>Carlos M. — Síndico</strong></div>
+<div><div class="stars">★★★★★</div><p>“Resolveu um problema que outros não achavam. Rápido, limpo e com preço justo.”</p><strong>Fernanda L. — Loja comercial</strong></div>
+<div><div class="stars">★★★★★</div><p>“Fez a reforma elétrica da casa com segurança e garantia. Recomendo de olhos fechados.”</p><strong>Mariana S. — Residencial</strong></div></div></div></section>
+
+<section id="faq" class="section faq"><div class="wrap"><h2>Dúvidas frequentes</h2>
+<details open><summary>Você atende emergência?</summary><p>Sim. Selecione “Emergência” no orçamento ou chame direto no WhatsApp (53) 99707-3648.</p></details>
+<details><summary>Preciso desligar a energia?</summary><p>Na maioria dos serviços, sim, por segurança. Eu oriento tudo antes de começar.</p></details>
+<details><summary>O orçamento é pago?</summary><p>Não. O orçamento inicial é sem compromisso. O valor final é fechado após a visita/análise.</p></details>
+<details><summary>Você dá garantia?</summary><p>Sim. Serviço com garantia e executado seguindo as normas de segurança (NR-10).</p></details>
+<details><summary>Quais formas de pagamento?</summary><p>Pix, dinheiro e cartão (a combinar). Condições definidas na proposta.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap footer-in"><div><strong>OTÁVIO RENAN</strong><p>Eletricista Predial Profissional<br>Serviço com Garantia • NR-10</p></div><div><strong>Contato</strong><p>WhatsApp: (53) 99707-3648<br>Predial • Comercial • Residencial</p></div><a class="btn-gold" href="https://wa.me/5535997073648" target="_blank" rel="noopener">Pedir orçamento</a></div><p class="copy">© 2026 Otávio Renan — Eletricista Predial Profissional. Todos os direitos reservados.</p></footer>
+<a class="float-whats" href="https://wa.me/5535997073648?text=Olá%20Otávio!%20Quero%20um%20orçamento." target="_blank" rel="noopener">💬 WhatsApp</a>
+<script src="script.js"></script>
+</body></html>
