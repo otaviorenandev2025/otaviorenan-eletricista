@@ -1,10 +1,10 @@
 const servicos=[
-{n:"Instalações Elétricas",d:"Instalações novas e completas com segurança e acabamento limpo.",p:"a partir de R$ 180",base:180},
-{n:"Manutenção",d:"Diagnóstico e correção de falhas, disjuntores desarmando, tomadas e iluminação.",p:"a partir de R$ 120",base:120},
-{n:"Reformas",d:"Modernização da rede elétrica, troca de fiação e adequação do imóvel.",p:"a partir de R$ 350",base:350},
-{n:"Quadros de Distribuição",d:"Montagem, organização, identificação e troca de quadros e disjuntores.",p:"a partir de R$ 280",base:280},
-{n:"Cabeamento",d:"Passagem de cabos, eletrodutos e organização da rede.",p:"a partir de R$ 150",base:150},
-{n:"Padrão de Entrada",d:"Instalação e adequação do padrão de entrada conforme a concessionária.",p:"a partir de R$ 400",base:400},
+{n:"Instalações Elétricas",d:"Instalações novas e completas com segurança e acabamento limpo.",p:"a partir de R$ 180",base:700},
+{n:"Manutenção",d:"Diagnóstico e correção de falhas, disjuntores desarmando, tomadas e iluminação.",p:"a partir de R$ 120",base:300},
+{n:"Reformas",d:"Modernização da rede elétrica, troca de fiação e adequação do imóvel.",p:"a partir de R$ 350",base:680},
+{n:"Quadros de Distribuição",d:"Montagem, organização, identificação e troca de quadros e disjuntores.",p:"a partir de R$ 280",base:350},
+{n:"Cabeamento",d:"Passagem de cabos, eletrodutos e organização da rede.",p:"a partir de R$ 150",base:300},
+{n:"Padrão de Entrada",d:"Instalação e adequação do padrão de entrada conforme a concessionária.",p:"a partir de R$ 400",base:1200},
 ];
 const grid=document.getElementById('servicosGrid');
 grid.innerHTML=servicos.map(s=>`<article><div style="font-size:28px">⚡</div><h3>${s.n}</h3><p>${s.d}</p><div class="price">${s.p}</div><button class="btn-gold" onclick="selecionarServico('${s.n}')">Orçar este serviço</button></article>`).join('');
@@ -15,9 +15,9 @@ function atualizarEstimativa(){
  const s=document.getElementById('quickServico').value, q=parseInt(document.getElementById('quickQtd').value||5), u=document.getElementById('quickUrgencia').value;
  const urg=u==='emergencia'?'Emergência':u==='urgente'?'Urgente':'Normal';
  document.getElementById('quickEstimate').textContent='Estimativa: '+calc(mapa[s]||200,q,urg);
- const serv=document.getElementById('fServico').value; const baseMap={'Instalação elétrica':180,'Manutenção':120,'Reforma elétrica':350,'Quadro de distribuição':280,'Cabeamento':150,'Padrão de entrada':400,'Iluminação / Tomadas':140,'Outro':180};
+ const serv=document.getElementById('fServico').value; const baseMap={'Instalação elétrica':700,'Manutenção':300,'Reforma elétrica':680,'Quadro de distribuição':350,'Cabeamento':300,'Padrão de entrada':1200,'Iluminação / Tomadas':100,'Outro':200};
  const q2=parseInt(document.getElementById('fQtd').value||5); const urg2=document.getElementById('fUrgencia').value;
- document.getElementById('estimateFull').textContent=calc(baseMap[serv]||180,q2,urg2);
+ document.getElementById('estimateFull').textContent=calc(baseMap[serv]||700,q2,urg2);
 }
 ['quickServico','quickQtd','quickUrgencia','fServico','fQtd','fUrgencia'].forEach(id=>document.getElementById(id).addEventListener('input',atualizarEstimativa));
 atualizarEstimativa();
